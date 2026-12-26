@@ -1,6 +1,24 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prompt Studio</title><link rel="stylesheet" href="./style.css"></head>
+<title>Prompt Studio</title>
+<script>
+  if (location.origin === 'https://gogobarbq.github.io'
+      && (location.pathname === '/prompt-studio/' || location.pathname === '/prompt-studio/index.html')) {
+    const measurementId = 'G-YJNFXGMR33';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+      page_location: location.origin + '/prompt-studio/',
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    const analyticsScript = document.createElement('script');
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(analyticsScript);
+  }
+</script><link rel="stylesheet" href="./style.css"></head>
 <body><header><div><div class="brand">✳ Prompt Studio</div><div class="sub">個人 Prompt Library · GitHub Pages</div></div><div class="right">READ ONLY</div></header>
 <main class="shell"><aside class="panel sidebar"><h2>探索 Prompt</h2><div class="muted">搜尋、分類與最後更新日期</div>
 <input id="search" type="search" placeholder="搜尋標題、標籤、專案..."><select id="sort" aria-label="排序方式"><option value="updated">最近更新優先</option><option value="title">名稱排序</option><option value="id">ID 排序</option></select><div class="stats" id="filters"></div><p class="muted" id="count"></p><div id="items"></div></aside>
